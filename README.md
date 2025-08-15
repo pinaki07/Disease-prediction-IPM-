@@ -1,1 +1,1 @@
-# Disease-prediction-IPM-
+# group-project-for-IPM
